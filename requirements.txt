@@ -1,0 +1,4 @@
+pandas
+streamlit
+pydeck
+qiskit-optimization==0.7.0
